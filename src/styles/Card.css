@@ -1,0 +1,179 @@
+.card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-premium);
+}
+
+.card-image-wrapper {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.card-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-smooth);
+}
+
+.card:hover .card-image-wrapper img {
+  transform: scale(1.08);
+}
+
+.card-content {
+  padding: var(--space-md);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-content h3 {
+  font-size: 1.4rem;
+  margin-bottom: var(--space-xs);
+  color: var(--color-accent);
+}
+
+.card-content p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: var(--space-sm);
+  flex-grow: 1;
+}
+
+/* Variant: Overlay */
+.card-overlay {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  color: var(--color-white);
+  border-radius: var(--radius-lg);
+  border: none;
+}
+
+.card-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(45, 27, 23, 0.85) 0%, rgba(45, 27, 23, 0) 60%);
+  transition: var(--transition-smooth);
+}
+
+.card-overlay:hover::before {
+  background: linear-gradient(to top, rgba(45, 27, 23, 0.95) 0%, rgba(45, 27, 23, 0.1) 80%);
+}
+
+.card-overlay-content {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-lg) var(--space-md);
+  width: 100%;
+}
+
+.card-overlay-content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-white);
+}
+
+.card-overlay-content p {
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--color-white);
+}
+
+/* Variant: Icon (Signature Cards - Matched to Screenshot) */
+.card-icon {
+  background-color: rgba(254, 252, 207, 0.4); /* Very soft cream backing */
+  padding: var(--space-2xl) var(--space-md);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(62, 39, 35, 0.05);
+  box-shadow: 0 4px 20px rgba(61, 43, 31, 0.02);
+}
+
+.card-icon:hover {
+  background-color: var(--color-white);
+  border-color: rgba(62, 39, 35, 0.1);
+  box-shadow: 0 20px 40px rgba(61, 43, 31, 0.06);
+}
+
+.card-icon-area {
+  width: 80px;
+  height: 80px;
+  background-color: #fce4ec; /* Soft Peach/Pink Circle as per screenshot */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-lg);
+  color: #26170c; /* Brown icon */
+}
+
+.card-icon h3 {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  color: #26170c;
+  margin-bottom: var(--space-sm);
+  font-weight: 500;
+}
+
+.card-icon p {
+  color: #6b5c42; /* Soft brown description */
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 250px;
+  margin: 0 auto var(--space-lg);
+}
+
+.card-tags {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tag-pill {
+  display: inline-block;
+  background-color: #fce4ec; /* Matches icon area circle */
+  color: #26170c; /* Brown text on peach tag */
+  padding: 0.35rem 1.1rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  text-transform: capitalize; /* More editorial than uppercase */
+  letter-spacing: 0.02em;
+  font-weight: 600;
+  transition: var(--transition-fast);
+}
+
+@media (max-width: 768px) {
+  .card-overlay {
+    aspect-ratio: 4 / 5; /* Maintain editorial ratio on mobile */
+  }
+  .card-content {
+    padding: var(--space-md) var(--space-sm);
+  }
+  .card-overlay-content {
+    padding: var(--space-lg) var(--space-sm);
+  }
+}
+

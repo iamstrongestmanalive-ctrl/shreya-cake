@@ -1,0 +1,221 @@
+.collections-intro {
+  padding-bottom: 0;
+}
+
+.collections-intro .intro-grid {
+  align-items: flex-end;
+}
+
+.intro-tags {
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}
+
+.badge.outline {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-pill);
+}
+
+/* Featured Grid */
+.featured-collection-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: var(--space-lg);
+  margin: var(--space-xl) 0;
+}
+
+.large-card {
+  min-height: 600px;
+}
+
+.medium-card {
+  background-color: var(--color-card);
+  border-radius: var(--radius-lg);
+}
+
+/* Flavor Row */
+.flavor-row {
+  margin: var(--space-md) 0;
+  padding: var(--space-lg) 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.flavor-container {
+  overflow: hidden;
+}
+
+.flavor-scroll {
+  display: flex;
+  gap: var(--space-md);
+  overflow-x: auto;
+  padding: 0.5rem var(--space-md); /* Side padding for mobile scroll */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  margin: 0 calc(-1 * var(--space-md)); /* Allow scroll to edges */
+}
+
+.flavor-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.flavor-pill {
+  white-space: nowrap;
+  padding: 0.8rem 2rem;
+  background-color: var(--color-white);
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  color: var(--color-accent);
+  border: 1px solid var(--color-border);
+  font-weight: 500;
+  transition: var(--transition-fast);
+}
+
+.flavor-pill:hover {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+/* Daily Treats */
+.daily-treats {
+  margin-top: 0;
+  padding-top: var(--space-lg);
+}
+
+.section-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--space-lg);
+}
+
+.daily-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+/* Newsletter Section */
+.newsletter-section {
+  margin-top: var(--space-xl);
+}
+
+.newsletter-box {
+  background-color: var(--color-accent);
+  padding: var(--space-2xl) var(--space-lg);
+  text-align: center;
+  border-radius: var(--radius-lg);
+  color: var(--color-white);
+}
+
+.newsletter-box h2 {
+  color: var(--color-white);
+  margin-bottom: var(--space-sm);
+}
+
+.newsletter-box .subheading {
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 auto;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 550px;
+  margin: var(--space-xl) auto 0;
+  gap: var(--space-sm);
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  font-family: inherit;
+  color: var(--color-white);
+  backdrop-filter: blur(10px);
+}
+
+.newsletter-form input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.newsletter-form input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  border-color: var(--color-white);
+}
+
+.newsletter-form .btn {
+  background-color: var(--color-white);
+  color: var(--color-accent);
+}
+
+@media (max-width: 1024px) {
+  .featured-collection-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .intro-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  .collections-intro {
+    padding-bottom: var(--space-md);
+  }
+
+  .intro-tags {
+    justify-content: flex-start;
+    margin-top: 0;
+  }
+
+  .featured-collection-grid {
+    margin: var(--space-md) 0;
+  }
+
+  .large-card, .medium-card {
+    min-height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .flavor-row {
+    margin: var(--space-md) 0;
+    padding: var(--space-md) 0;
+  }
+
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+  }
+
+  .daily-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .newsletter-section {
+    margin-top: var(--space-lg);
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .heading-section {
+    font-size: 2.2rem;
+  }
+
+  .subheading {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,192 @@
+.about-intro-grid {
+  align-items: center;
+  gap: var(--space-2xl);
+}
+
+.about-text {
+  padding-right: var(--space-xl);
+}
+
+.about-text h1 {
+  margin: var(--space-sm) 0 var(--space-md);
+}
+
+.about-text .subheading {
+  margin-bottom: var(--space-xl);
+}
+
+.about-cta-row {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.about-image-column {
+  position: relative;
+}
+
+.portrait-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.about-portrait {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  box-shadow: var(--shadow-premium);
+}
+
+.about-quote-card {
+  position: absolute;
+  bottom: -40px;
+  left: -60px;
+  background-color: var(--color-white);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  max-width: 280px;
+  box-shadow: var(--shadow-premium);
+  border: 1px solid var(--color-border);
+  z-index: 2;
+}
+
+.about-quote-card p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--color-accent);
+}
+
+/* Journey Section */
+.journey-section {
+  background-color: var(--color-bg);
+}
+
+.header-accent {
+  width: 40px;
+  height: 2px;
+  background-color: var(--color-accent);
+  margin: var(--space-sm) auto var(--space-xl);
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+/* Story Banner */
+.story-banner {
+  height: 70vh;
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  margin: 0 var(--space-md);
+  overflow: hidden;
+}
+
+.story-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(45, 27, 23, 0.7) 0%, rgba(45, 27, 23, 0.2) 100%);
+}
+
+.story-banner-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--color-white);
+  max-width: 800px;
+  padding: var(--space-xl);
+}
+
+.story-banner-content h2 {
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.story-banner-content .subheading {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 auto var(--space-lg);
+}
+
+/* Ingredients */
+.ingredients-section {
+  text-align: center;
+}
+
+.ingredients-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}
+
+.ingredient-tag {
+  background-color: var(--color-tag);
+  padding: 1rem 2.5rem;
+  border-radius: var(--radius-pill);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-accent);
+  border: 1px solid transparent;
+  transition: var(--transition-fast);
+}
+
+.ingredient-tag:hover {
+  background-color: var(--color-white);
+  border-color: var(--color-border);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 1024px) {
+  .about-intro-grid {
+    gap: var(--space-lg);
+    text-align: center;
+  }
+  
+  .about-text {
+    padding-right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .about-quote-card {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    margin: var(--space-md) auto 0;
+    max-width: 100%;
+  }
+
+  .journey-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-cta-row {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .journey-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .story-banner {
+    height: auto;
+    padding: var(--space-2xl) var(--space-md);
+    margin: 0;
+    border-radius: 0;
+  }
+}
